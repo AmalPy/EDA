@@ -1,0 +1,122 @@
+Student_ID,Name,Department,Gender,Year,Attendance_Percent,Study_Hours_Per_Day,Internal_Marks,Assignment_Score,Previous_GPA,Backlogs,Internet_Access,Extracurricular_Activities,Final_Result
+STU001,Student_001,Civil,Male,4,75.5,2.8,40.0,32.7,7.13,0,Yes,Yes,Needs Support
+STU002,Student_002,ECE,Male,4,88.5,5.7,60.8,65.3,6.97,4,Yes,Yes,Needs Support
+STU003,Student_003,IT,Female,1,64.6,4.6,65.0,63.2,8.44,2,Yes,Yes,Needs Support
+STU004,Student_004,Mechanical,Female,3,98.2,1.9,62.5,67.7,4.16,1,Yes,No,Pass
+STU005,Student_005,CSE,Female,3,,3.7,45.0,44.9,7.54,0,Yes,No,Needs Support
+STU006,Student_006,IT,Male,4,91.3,2.7,53.7,59.3,8.82,0,Yes,Yes,Pass
+STU007,Student_007,Civil,Female,3,75.7,2.8,70.0,61.7,5.86,3,Yes,No,Needs Support
+STU008,Student_008,Civil,Female,2,91.0,3.4,38.9,38.8,6.68,0,Yes,No,Needs Support
+STU009,Student_009,CSE,Female,2,93.8,4.0,,44.5,6.27,0,Yes,No,Needs Support
+STU010,Student_010,ECE,Male,2,84.6,2.8,47.6,37.9,6.12,0,No,No,Needs Support
+STU011,Student_011,ECE,Female,3,84.6,4.6,57.4,44.9,6.74,1,Yes,Yes,Pass
+STU012,Student_012,IT,Male,4,85.0,,53.3,58.8,8.67,1,Yes,Yes,Pass
+STU013,Student_013,Mechanical,Male,2,72.5,3.2,56.6,53.8,9.12,1,Yes,No,Pass
+STU014,Student_014,IT,Female,2,80.4,6.6,56.9,48.7,6.73,1,Yes,Yes,Pass
+STU015,Student_015,ECE,Male,1,80.3,3.5,61.2,60.4,9.2,0,No,No,Pass
+STU016,Student_016,CSE,Female,3,86.2,5.1,59.8,68.8,7.14,3,No,Yes,Needs Support
+STU017,Student_017,EEE,Male,4,93.0,3.3,67.5,49.3,,0,Yes,Yes,Pass
+STU018,Student_018,CSE,Male,1,70.4,4.0,52.7,40.7,7.0,1,Yes,Yes,Pass
+STU019,Student_019,IT,Male,1,80.6,3.1,47.2,39.8,7.24,0,Yes,No,Needs Support
+STU020,Student_020,Mechanical,Female,3,98.3,3.0,58.4,70.1,7.5,4,Yes,Yes,Needs Support
+STU021,Student_021,Civil,Male,1,135.0,2.2,55.8,58.1,10.0,0,No,Yes,Pass
+STU022,Student_022,ECE,Male,4,73.0,3.8,62.3,68.4,8.04,0,Yes,No,Pass
+STU023,Student_023,IT,Male,2,84.2,2.1,30.7,21.6,6.32,0,Yes,Yes,Needs Support
+STU024,Student_024,IT,Male,1,91.3,4.1,65.0,56.0,8.17,0,Yes,Yes,Pass
+STU025,Student_025,Civil,Female,4,82.1,4.6,52.3,55.9,6.7,0,Yes,Yes,Pass
+STU026,Student_026,CSE,Female,1,96.6,3.7,59.6,60.1,6.56,1,Yes,Yes,Pass
+STU027,Student_027,ECE,Female,2,91.4,2.8,37.6,42.0,8.1,0,Yes,Yes,Needs Support
+STU028,Student_028,CSE,Male,1,91.3,3.8,62.3,60.8,7.13,3,Yes,No,Needs Support
+STU029,Student_029,CSE,Female,1,88.1,2.8,43.7,45.9,7.41,0,Yes,Yes,Needs Support
+STU030,Student_030,Mechanical,Female,1,,4.4,48.6,49.9,7.12,1,Yes,No,Needs Support
+STU031,Student_031,Civil,Male,1,79.7,0.8,46.9,53.1,7.47,0,No,No,Needs Support
+STU032,Student_032,IT,Male,1,60.0,2.8,54.2,60.7,7.57,1,No,Yes,Needs Support
+STU033,Student_033,ECE,Female,1,99.6,0.6,32.5,19.5,4.97,1,Yes,Yes,Needs Support
+STU034,Student_034,ECE,Male,3,77.0,1.3,57.3,39.3,7.83,0,Yes,Yes,Pass
+STU035,Student_035,ECE,Female,3,83.2,5.0,60.6,68.6,6.02,3,Yes,No,Needs Support
+STU036,Student_036,CSE,Male,2,96.4,4.4,61.7,71.2,5.51,0,No,Yes,Pass
+STU037,Student_037,CSE,Female,2,64.4,2.3,51.5,43.3,7.04,0,Yes,No,Needs Support
+STU038,Student_038,ECE,Male,2,68.2,1.2,36.0,21.1,7.19,1,,No,Needs Support
+STU039,Student_039,CSE,Male,4,64.4,0.5,42.7,43.5,6.34,2,Yes,No,Needs Support
+STU040,Student_040,Mechanical,Male,4,73.3,2.5,44.7,52.1,8.01,0,Yes,No,Needs Support
+STU041,Student_041,ECE,Female,1,86.8,6.3,68.7,83.1,5.62,0,Yes,No,Pass
+STU042,Student_042,IT,Male,1,87.8,3.8,71.4,75.5,6.65,2,Yes,Yes,Pass
+STU043,Student_043,Mechanical,Female,1,85.0,2.5,39.6,36.6,6.46,1,Yes,Yes,Needs Support
+STU044,Student_044,ECE,Female,2,66.5,3.8,33.7,26.6,7.05,4,Yes,Yes,Needs Support
+STU045,Student_045,IT,Male,3,56.6,1.2,58.3,58.4,7.41,0,Yes,No,Needs Support
+STU046,Student_046,Civil,Female,2,82.6,2.8,77.3,74.9,5.99,1,Yes,No,Pass
+STU047,Student_047,ECE,Male,1,76.8,3.3,,42.6,7.9,0,Yes,No,Pass
+STU048,Student_048,CSE,Male,2,87.1,3.1,34.2,50.6,7.17,3,Yes,Yes,Needs Support
+STU049,Student_049,Mechanical,Female,3,89.7,4.2,57.1,71.4,5.02,0,Yes,No,Pass
+STU050,Student_050,CSE,Male,1,83.5,3.6,53.7,62.8,4.95,1,Yes,No,Pass
+STU051,Student_051,CSE,Female,4,90.4,4.1,57.7,50.3,7.09,0,No,No,Pass
+STU052,Student_052,CSE,Male,1,84.5,2.3,37.7,44.5,6.86,0,Yes,No,Needs Support
+STU053,Student_053,Civil,Female,4,87.8,4.4,67.2,72.3,6.99,1,Yes,Yes,Pass
+STU054,Student_054,Mechanical,Male,1,74.2,5.3,72.0,75.5,7.07,0,Yes,Yes,Pass
+STU055,Student_055,Mechanical,Female,4,80.0,1.9,31.5,41.5,7.35,2,Yes,No,Needs Support
+STU056,Student_056,Civil,Female,4,84.2,2.0,54.0,59.1,8.14,0,Yes,Yes,Pass
+STU057,Student_057,ECE,Female,4,91.0,4.9,84.9,90.8,5.88,1,Yes,Yes,Pass
+STU058,Student_058,EEE,Male,4,77.7,3.0,54.7,59.8,5.81,0,Yes,Yes,Pass
+STU059,Student_059,CSE,Male,4,87.7,,61.6,64.3,5.9,0,Yes,Yes,Pass
+STU060,Student_060,CSE,Male,3,79.1,2.6,49.2,34.9,7.42,0,Yes,No,Needs Support
+STU061,Student_061,Mechanical,Male,4,80.7,5.1,71.8,72.5,8.47,0,Yes,No,Pass
+STU062,Student_062,ECE,Male,1,91.1,3.4,38.1,33.7,6.63,0,Yes,Yes,Needs Support
+STU063,Student_063,EEE,Male,3,60.1,3.5,57.6,47.4,4.35,1,Yes,Yes,Needs Support
+STU064,Student_064,Civil,Female,3,67.7,5.2,62.3,75.8,5.23,1,Yes,No,Pass
+STU065,Student_065,Mechanical,Male,4,65.7,2.7,69.7,83.5,6.18,1,Yes,No,Pass
+STU066,Student_066,EEE,Male,2,56.3,15.0,45.3,56.2,6.49,0,Yes,No,Needs Support
+STU067,Student_067,EEE,Female,2,74.5,2.6,67.3,69.3,6.65,0,Yes,No,Pass
+STU068,Student_068,ECE,Female,3,90.2,3.8,46.8,57.6,7.14,0,Yes,Yes,Needs Support
+STU069,Student_069,CSE,Male,2,78.9,1.2,48.1,48.2,6.76,1,Yes,Yes,Needs Support
+STU070,Student_070,ECE,Female,1,84.2,4.0,62.2,63.8,8.25,2,Yes,No,Pass
+STU071,Student_071,CSE,Male,2,94.0,2.5,41.3,32.6,6.36,0,Yes,No,Needs Support
+STU072,Student_072,ECE,Female,2,96.6,4.7,65.0,68.2,6.15,1,Yes,No,Pass
+STU073,Student_073,IT,Female,1,81.2,0.5,50.1,50.6,7.63,0,Yes,No,Pass
+STU074,Student_074,CSE,Male,2,96.9,2.2,45.0,34.6,5.41,0,Yes,No,Needs Support
+STU075,Student_075,CSE,Female,2,83.0,1.0,24.1,23.7,7.53,0,Yes,Yes,Needs Support
+STU076,Student_076,CSE,Female,2,72.8,2.1,47.4,46.8,7.21,0,Yes,Yes,Needs Support
+STU077,Student_077,CSE,Male,2,75.5,3.5,47.0,61.4,6.94,1,Yes,Yes,Needs Support
+STU078,Student_078,Mechanical,Male,3,,3.0,49.6,56.8,8.85,2,Yes,Yes,Needs Support
+STU079,Student_079,EEE,Female,2,72.2,2.9,51.6,51.7,6.42,0,Yes,Yes,Pass
+STU080,Student_080,Civil,Female,4,78.1,3.0,35.9,37.9,9.37,0,Yes,No,Needs Support
+STU081,Student_081,Mechanical,Male,4,90.8,3.5,39.8,40.2,6.85,1,Yes,Yes,Needs Support
+STU082,Student_082,ECE,Male,2,100.0,1.9,51.2,49.6,5.7,3,Yes,Yes,Needs Support
+STU083,Student_083,Civil,Male,2,66.8,4.1,54.4,45.7,7.18,1,Yes,No,Pass
+STU084,Student_084,CSE,Female,3,86.3,4.1,34.0,32.8,5.92,0,Yes,No,Needs Support
+STU085,Student_085,CSE,Female,4,70.6,3.7,65.0,59.0,6.27,1,Yes,Yes,Pass
+STU086,Student_086,CSE,Female,3,87.2,3.9,61.1,51.1,7.54,0,Yes,No,Pass
+STU087,Student_087,Civil,Female,4,80.6,3.6,49.5,53.6,7.71,3,Yes,No,Needs Support
+STU088,Student_088,ECE,Male,3,61.9,5.8,56.6,59.7,6.42,0,Yes,No,Needs Support
+STU089,Student_089,CSE,Female,3,92.2,3.1,112.0,47.7,8.19,1,No,No,Pass
+STU090,Student_090,EEE,Male,2,75.3,2.8,55.3,54.3,8.37,0,Yes,Yes,Pass
+STU091,Student_091,CSE,Male,3,76.1,2.2,72.0,80.0,8.68,0,Yes,No,Pass
+STU092,Student_092,Mechanical,Male,1,70.2,1.9,50.6,59.1,,2,Yes,Yes,Pass
+STU093,Student_093,ECE,Female,3,74.8,1.6,48.5,56.7,8.6,1,Yes,No,Needs Support
+STU094,Student_094,ECE,Male,4,86.7,2.0,45.3,45.6,5.03,0,Yes,No,Needs Support
+STU095,Student_095,ECE,Male,1,79.9,3.1,61.8,55.0,6.75,3,No,Yes,Needs Support
+STU096,Student_096,Mechanical,Male,3,85.6,3.6,62.9,54.2,6.15,2,Yes,Yes,Pass
+STU097,Student_097,ECE,Female,1,86.0,3.3,67.3,70.1,7.23,0,Yes,No,Pass
+STU098,Student_098,CSE,Female,3,96.5,2.2,43.0,46.0,6.47,0,Yes,No,Needs Support
+STU099,Student_099,CSE,Male,1,78.2,4.4,57.0,67.3,6.92,0,Yes,Yes,Pass
+STU100,Student_100,IT,Female,4,65.8,4.2,55.4,64.2,9.17,1,Yes,No,Pass
+STU101,Student_101,IT,Female,1,93.7,3.0,60.9,59.8,6.91,0,Yes,No,Pass
+STU102,Student_102,Mechanical,Male,4,78.4,2.4,64.4,54.4,7.56,0,Yes,No,Pass
+STU103,Student_103,CSE,Male,4,94.3,3.9,53.8,51.2,6.84,2,Yes,No,Pass
+STU104,Student_104,IT,Male,3,86.2,3.4,51.2,52.9,7.18,3,,Yes,Needs Support
+STU105,Student_105,Civil,Female,4,80.6,1.3,45.9,44.3,7.11,2,Yes,No,Needs Support
+STU106,Student_106,Mechanical,Male,4,85.8,3.1,51.1,46.5,7.59,3,Yes,Yes,Needs Support
+STU107,Student_107,ECE,Female,4,100.0,3.5,65.5,67.5,8.38,1,Yes,No,Pass
+STU108,Student_108,CSE,Male,2,100.0,2.0,24.5,20.5,8.91,1,Yes,Yes,Needs Support
+STU109,Student_109,CSE,Male,3,82.8,3.4,47.1,42.1,7.44,1,Yes,No,Needs Support
+STU110,Student_110,IT,Female,1,83.8,1.3,35.0,37.5,12.0,0,Yes,Yes,Needs Support
+STU111,Student_111,ECE,Female,3,93.8,4.9,41.2,38.0,5.83,0,Yes,Yes,Needs Support
+STU112,Student_112,CSE,Female,1,72.7,4.8,54.2,56.2,7.0,0,Yes,No,Pass
+STU113,Student_113,ECE,Male,3,85.7,2.9,43.2,45.4,8.13,1,Yes,No,Needs Support
+STU114,Student_114,EEE,Male,3,81.7,3.7,55.2,46.1,8.05,0,Yes,No,Pass
+STU115,Student_115,CSE,Male,2,85.5,0.5,49.1,45.3,7.33,0,Yes,No,Needs Support
+STU116,Student_116,IT,Male,3,72.8,1.7,42.7,54.2,8.08,1,Yes,No,Needs Support
+STU117,Student_117,Civil,Female,3,64.5,2.8,41.5,32.2,7.64,0,Yes,No,Needs Support
+STU118,Student_118,Mechanical,Male,4,59.2,1.8,45.2,28.3,8.42,0,Yes,Yes,Needs Support
+STU119,Student_119,ECE,Female,2,69.7,4.1,70.1,55.2,7.42,2,Yes,No,Pass
+STU120,Student_120,Mechanical,Female,3,77.0,5.8,60.0,60.2,6.71,2,Yes,No,Pass
+STU015,Student_015,ECE,Male,1,80.3,3.5,61.2,60.4,9.2,0,No,No,Pass
